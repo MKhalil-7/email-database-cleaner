@@ -1,0 +1,5 @@
+Flask
+pandas
+email-validator
+dnspython
+openpyxl
